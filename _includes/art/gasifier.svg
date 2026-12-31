@@ -1,0 +1,5 @@
+<svg viewBox="0 0 520 300" role="img" aria-label="Cross-section of underground coal gasification: air and steam go down one well, and product gas comes up another from the cavity in the coal seam"><rect width="520" height="300" fill="#eef0fb"/><path d="M0 74h520v116H0z" fill="#c5cae6"/><path d="M0 116q130-14 260 0t260 0v74H0z" fill="#a7aedb"/><path d="M0 190h520v66H0z" fill="#12162b"/><path d="M0 256h520v44H0z" fill="#7f88c4"/>
+<path d="M124 236c-8-44 40-62 92-58 60-10 140 6 156 34 8 16 0 26-16 28H140z" fill="#ffd21f"/><path d="M150 232c8-24 28-14 34-34 16 14 30 10 28 34zM222 234c4-20 20-14 28-30 14 14 22 12 20 30z" fill="#1b36c8"/>
+<path d="M126 30v190" stroke="#1b36c8" stroke-width="12"/><path d="M372 30v190" stroke="#1b36c8" stroke-width="12"/><path d="M108 74h36M354 74h36" stroke="#12162b" stroke-width="8"/>
+<path d="M126 92v62m-9-12l9 14 9-14" stroke="#fff" stroke-width="3" fill="none"/><path d="M372 156V94m-9 12l9-14 9 14" stroke="#fff" stroke-width="3" fill="none"/>
+<text x="146" y="42">Air and steam in</text><text x="392" y="42">Product gas out</text><text x="22" y="228" class="inv">Coal seam</text><text x="276" y="226">Cavity</text></svg>

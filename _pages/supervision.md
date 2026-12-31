@@ -3,9 +3,9 @@ layout: archive
 permalink: /supervision/
 title: "Student supervision"
 excerpt: "Ph.D., M.S. and undergraduate students supervised by Ali Arshad."
-author_profile: true
+lead: "Three completed Ph.D. students as supervisor and a fourth in progress, two as co-supervisor, and nine M.S. students."
 ---
-Dr. Ali Arshad has supervised three completed Ph.D. students and is supervising a fourth. He has also co-supervised two completed Ph.D. students, and supervised or co-supervised nine M.S. students. All students are at COMSATS University Islamabad unless stated.
+All students are at COMSATS University Islamabad unless stated.
 
 ## Ph.D. students
 
