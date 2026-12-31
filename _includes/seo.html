@@ -118,6 +118,9 @@
       "@context" : "http://schema.org",
       "@type" : "{% if site.social.type %}{{ site.social.type }}{% else %}Person{% endif %}",
       "name" : "{{ site.social.name | default: site.name }}",
+      "alternateName" : "Ali Arshad Uppal",
+      "jobTitle" : "Tenured Associate Professor",
+      "affiliation" : { "@type" : "CollegeOrUniversity", "name" : "COMSATS University Islamabad" },
       "url" : {{ seo_url | jsonify }},
       "sameAs" : {{ site.social.links | jsonify }}
     }

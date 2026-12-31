@@ -1,65 +1,81 @@
 ---
 layout: archive
+title: "Research"
+excerpt: "Funded projects, research areas and collaborations of Ali Arshad at COMSATS University Islamabad."
 permalink: /ResearchProjects/
 author_profile: true
-redirect_from:
-  - /resume
 ---
+## Intelligent battery pack for electric scooters
 
-{% include base_path %}
+**Design and Development of Intelligent Battery Pack for Range Extension of Electric Scooter**
 
-# 1. Current Research
-## 1.1. Design and Development of Intelligent Battery Pack for Range Extension of Electric Scooter (PSF-CRP/TUBITAK-IV/EV/C-COMSATS (26))--Funding amount: 19.37 Million PKR
+| Funding | PSF–TÜBİTAK competitive research grant, PKR 19.14 million. One of nine projects selected in the 2024 joint call. |
+| Project number | PSF-CRP/TUBITAK-IV/EV/C-COMSATS (26) |
+| Period | Two years from June 2025 |
+| Principal Investigators | Dr. Ali Arshad, COMSATS University Islamabad (Pakistan) and Dr. Habip Şahin, Fırat University (Türkiye) |
+| Co-Principal Investigators | Dr. Qadeer Ahmed, The Ohio State University (USA) and Dr. Abdul Rehman Yasin, The University of Lahore (Pakistan) |
+| Research team | Dr. Ahmad Yar, Sohail Ahmad, Afaq Ahmed, Dr. Azmat Ullah and Sheher Bano |
 
-### 1.1.1. Team Members
-Dr. Ali Arshad Uppal (PI, Pakistan), Dr. Qadeer Ahmed (Co-PI, USA), Dr. Ahmad Yar (RA), Mr. Afaq Ahmed (RA), Mr. Sohail Ahmed (RA), Mr. Azmatullah (PhD student) and Ms. Sheharbano (PhD student)
+An electric vehicle's range depends on its battery pack, and the pack must stop when its weakest cell is empty, even if the others still hold charge. Active cell balancing moves charge from stronger cells to weaker ones. This project designs a balancing system for an electric scooter that makes more of the stored energy available during a trip.
 
-### 1.1.2. Background
-The electric vehicle (EV) market is steadily growing, with projections indicating over 672 million EVs on the roads by 2050. The battery pack, primarily lithium-ion, serves as the core of an EV, influencing its range. Cell imbalance, a key factor limiting EV range, can lead to battery pack shutdown based on a single cell’s condition. Active cell balancing (ACB) emerges as a crucial solution to counter cell imbalance, enhancing overall battery pack performance, safety, and consequently, EV range.
+<div class="figure-row">
+  <figure><img src="{{ '/images/BB_EV.jpg' | relative_url }}" alt="Circuit of two battery cells joined by a balancing network, feeding the inverter, electric machine and vehicle"><figcaption>A buck-boost network balances two cells while they power the vehicle.</figcaption></figure>
+  <figure><img src="{{ '/images/CS.jpg' | relative_url }}" alt="Block diagram of a predictive controller, pulse width modulator, balancing network and Kalman filter in a closed loop"><figcaption>The control loop: a nonlinear model predictive controller (NMPC) drives the balancing network (ACBN), and a Kalman filter (SDKF) estimates the state of the cells.</figcaption></figure>
+</div>
 
-### 1.1.3. Proposed Research
-EV battery packs are equipped with a battery management system (BMS), responsible for monitoring and control. The cell equalization circuit, a pivotal BMS component, plays a vital role. This research aims to extend EV range through state-of-charge (SoC)-based ACB, with objectives including:
-1. Selecting an appropriate ACB network (ACBN)
-2. Developing a mathematical model for a cell, considering SoC, thermal dynamics, and terminal voltage
-3. Detailed mathematical modeling of ACBN, encompassing cell dynamics, balancing currents, and power losses
-4. Designing a range-maximizing, robust nonlinear model predictive control (NMPC) using the ACBN model
-5. Conducting a simulation study to showcase NMPC performance and EV range extension
-6. Developing a prototype for real-time implementation.
+**Objectives**
 
-### 1.1.4. Intellectual Merit
-Despite extensive research in ACB control, certain avenues require exploration. Research gaps include:
-* Often overlooked high-fidelity modeling of balancing currents and power losses, crucial for assessing ACBN efficiency
-* The subjective choice of a cell dynamics model, necessitating alignment with both ACB (local) and EV range extension (global) paradigms
-* The nascent stage of research on range extension-aware NMPC, demanding further development.
-  
-### 1.1.5. Broader Impact
-The control system’s design for EV battery packs extends beyond immediate applications, offering broader impacts such as:
-* Advancing scientific knowledge by combining data-driven and model-based methods to understand and control battery systems, capturing their complex dynamics.
-* Enhancing EV industry innovation and competitiveness through a novel technique optimizing battery performance and safety under diverse conditions.
-* Improving environmental and social benefits of EVs by reducing emissions, energy consumption, and
-battery degradation, while increasing driving range, reliability, and affordability
+1. Select a suitable balancing network.
+2. Model each cell, including its state of charge, temperature and terminal voltage.
+3. Model the balancing network, including its currents and power losses.
+4. Design a robust nonlinear model predictive controller that maximises range.
+5. Test the controller in simulation.
+6. Build a prototype that runs in real time.
 
-### 1.1.6. Research Contributions
- 1. [Model-Based Quantitative Analysis of a Capacitive Cell Balancing Technique using SoC Estimator](https://aauppal.github.io/publication/C5)
- 2. [Power Losses Aware Nonlinear Model Predictive Control Design for Active Cell Balancing](https://aauppal.github.io/publication/J30)
- 3. [Nonlinear Model Predictive Control Design for Active Cell Balancing and Thermal Management](https://aauppal.github.io/publication/C6)
- 4. [Model-Based Quantitative Analysis of Power Losses Aware Active Cell Balancing Networks with Load](https://aauppal.github.io/publication/J32)
- 5. [Performance Analysis of Model Predictive Controllers for Active Cell Balancing of Electric Vehicle Battery](https://aauppal.github.io/publication/C7)
- 6. [NMPC-Based Performance Evaluation of Active Balancing Networks of Li-ion Batteries for Overnight EV Charging](https://aauppal.github.io/publication/J33)
- 7. [Design and Evaluation of Nonlinear MPC for Active Load Balancing in Adjacent Battery Cells](https://aauppal.github.io/publication/C8)
- 8. [Scalable and Modular Control Framework for Managing Active Cell Balancing Challenges](https://aauppal.github.io/publication/J34)
- 9. [Electric vehicle range extension using nonlinear MPC based active battery cell balancing](https://aauppal.github.io/publication/J36)
+**Progress in the first year**
 
+* Models of the battery pack and of two balancing circuits, switched-capacitor and buck-boost, with their power losses.
+* A Kalman filter that estimates each cell's state of charge from voltage and current measurements.
+* A predictive controller for balancing and range extension, tested in simulation.
+* Two-cell and three-cell test benches for laboratory validation.
 
-# 2. Completed Projects
-## 2.1. Optimal Control of Active Cell Balancing Network for Lithium-ion Battery Pack--Funding amount: 0.4 Million PKR
-### 2.1.1 Team Members
-Dr. Ali Arshad Uppal (PI), Dr. Syed Bilal Javed (Co-PI, NESCOM) and Dr. Rizwan Azam (Co-PI, COMSATS)
+**Publications on active cell balancing**
 
-## 2.2. Machine Learning Based Control-Oriented Modeling of Underground Coal Gaisfication (UCG) Process
-### 2.2.1 Team Members
-Dr. Ali Arshad Uppal (PI), Mr. Afaq Ahmed and Dr. Syed Bilal Javed
-### 2.2.2 Research Contributions
- 1. [Nonlinear-Control-Oriented Modeling of the MultiVariable Underground Coal Gasification Process for UCG Project Thar: A Machine Learning Perspective](https://aauppal.github.io/publication/J29)
- 2. [Development of CAVLAB--A Control-Oriented MATLAB Based Simulator for an Underground Coal Gasification Process](https://aauppal.github.io/publication/J28)
- * [CAVLAB simulator](https://github.com/Hilberto-inf/CAVLAB--UCG-process-simulator)
+* [Electric vehicle range extension using nonlinear MPC based active battery cell balancing]({{ '/publication/J36' | relative_url }}), 2026
+* [Scalable and modular control framework for managing active cell balancing challenges]({{ '/publication/J34' | relative_url }}), 2025
+* [NMPC-based performance evaluation of active balancing networks of Li-ion batteries for overnight EV charging]({{ '/publication/J33' | relative_url }}), 2025
+* [Design and evaluation of nonlinear MPC for active load balancing in adjacent battery cells]({{ '/publication/C8' | relative_url }}), 2025
+* [Model-based quantitative analysis of power losses aware active cell balancing networks with load]({{ '/publication/J32' | relative_url }}), 2025
+* [Performance analysis of model predictive controllers for active cell balancing of electric vehicle battery]({{ '/publication/C7' | relative_url }}), 2024
+* [Nonlinear model predictive control design for active cell balancing and thermal management]({{ '/publication/C6' | relative_url }}), 2024
+* [Power losses aware nonlinear model predictive control design for active cell balancing]({{ '/publication/J30' | relative_url }}), 2023
+* [Model-based quantitative analysis of a capacitive cell balancing technique using SoC estimator]({{ '/publication/C5' | relative_url }}), 2022
+
+## Completed project: active cell balancing network
+
+**Optimal Control of Active Cell Balancing Network for Lithium-ion Battery Pack**
+
+| Funding | NESCOM, Pakistan, PKR 0.4 million |
+| Period | July 2024 to September 2025 |
+| Principal Investigator | Dr. Ali Arshad |
+| Co-Principal Investigators | Dr. M. Rizwan Azam (CUI) and Dr. Syed Bilal Javed (NESCOM) |
+
+## Underground coal gasification
+
+Underground coal gasification turns coal into gas without mining it. This work, much of it for the Thar coal field in Pakistan, has produced models of the process, robust controllers and an open MATLAB simulator.
+
+* [CAVLAB simulator on GitHub](https://github.com/Hilberto-inf/CAVLAB--UCG-process-simulator), described in [this article]({{ '/publication/J28' | relative_url }}), 2023
+* [A machine learning model of the process for control design]({{ '/publication/J29' | relative_url }}), 2023
+* [Multivariable dynamic sliding mode control for UCG Project Thar]({{ '/publication/J16' | relative_url }}), 2022
+* [Robust H∞ control for UCG Project Thar]({{ '/publication/J14' | relative_url }}), 2021
+* [Prediction of cavity growth]({{ '/publication/J7' | relative_url }}), 2019
+* [Sliding mode control of the gasification process]({{ '/publication/J4' | relative_url }}), 2018
+
+## Collaborations
+
+* **The Ohio State University, USA**: battery systems with Dr. Qadeer Ahmed, and sliding mode control with the late Prof. Vadim Utkin (seven joint journal articles).
+* **Fırat University, Türkiye**: the joint PSF–TÜBİTAK battery project, with Dr. Habip Şahin.
+* **King Fahd University of Petroleum and Minerals, Saudi Arabia**: active cell balancing for battery storage in small grids, with Dr. Aamer Iqbal Bhatti.
+* **University of Porto, Portugal**: control of airborne wind energy systems, with Dr. Fernando Fontes.
+* **University of Rostock, Germany**: observer-based robust control, with Prof. Harald Aschemann.
+* **Ghulam Ishaq Khan Institute, Pakistan**: electric vehicle batteries, with Dr. Arsalan Arif.
