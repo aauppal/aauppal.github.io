@@ -1,0 +1,16 @@
+{%- comment -%} Moving picture of active cell balancing. The heights here are the final state, shown when scripts or motion are off. {%- endcomment -%}
+<figure class="packs" id="packs">
+  <div class="pack" data-mode="off">
+    <p class="pack__name">Without balancing</p>
+    <div class="cells" aria-hidden="true"><i style="--q:23"></i><i style="--q:9"></i><i style="--q:18"></i><i style="--q:0"></i><i style="--q:14"></i><i style="--q:26"></i></div>
+    <div class="road" aria-hidden="true"><b style="--d:70"></b></div>
+    <p class="pack__say">The weakest cell is empty, so the pack stops.</p>
+  </div>
+  <div class="pack" data-mode="on">
+    <p class="pack__name">With balancing</p>
+    <div class="cells" aria-hidden="true"><i style="--q:0"></i><i style="--q:0"></i><i style="--q:0"></i><i style="--q:0"></i><i style="--q:0"></i><i style="--q:0"></i></div>
+    <div class="road" aria-hidden="true"><b style="--d:83"></b></div>
+    <p class="pack__say">The cells share their charge and empty together.</p>
+  </div>
+  <figcaption>Two identical battery packs on the same trip. Simplified illustration. <button type="button" id="replay" hidden>Play again</button></figcaption>
+</figure>

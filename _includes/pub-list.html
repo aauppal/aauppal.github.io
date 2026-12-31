@@ -2,8 +2,8 @@
 {% assign pubs = site.publications | where: "pubtype", include.type | sort: "date" | reverse %}
 {% assign n = pubs.size %}{% assign last_year = "" %}
 {% for pub in pubs %}{% assign y = pub.date | date: "%Y" %}
-{% if y != last_year %}{% unless forloop.first %}</ol>{% endunless %}
-<h3 class="pub-year">{{ y }}</h3>
-<ol class="pub-list">{% assign last_year = y %}{% endif %}
+{% if y != last_year %}{% unless forloop.first %}</ol></div>{% endunless %}
+<div class="year"><h3>{{ y }}</h3>
+<ol>{% assign last_year = y %}{% endif %}
 {% include pub-item.html number=n %}{% assign n = n | minus: 1 %}
-{% endfor %}</ol>
+{% endfor %}</ol></div>

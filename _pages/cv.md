@@ -3,7 +3,7 @@ layout: archive
 title: "Curriculum vitae"
 excerpt: "Experience, education, awards, talks and professional service of Ali Arshad."
 permalink: /cv/
-author_profile: true
+lead: "Experience, education, awards, talks and professional service."
 redirect_from:
   - /resume
 ---

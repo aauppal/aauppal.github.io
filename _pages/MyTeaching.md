@@ -3,9 +3,8 @@ layout: archive
 title: "Teaching"
 excerpt: "Courses and workshops taught by Ali Arshad at COMSATS University Islamabad."
 permalink: /MyTeaching/
-author_profile: true
+lead: "Six graduate and four undergraduate courses at COMSATS University Islamabad, and workshops on batteries, control and LaTeX."
 ---
-Dr. Ali Arshad has taught six graduate and four undergraduate courses at COMSATS University Islamabad. He also designed and conducted the Electric Machines and Control Systems laboratories.
 
 ## Graduate courses
 
@@ -26,6 +25,8 @@ Dr. Ali Arshad has taught six graduate and four undergraduate courses at COMSATS
 | Electric Machines | EEE371 | 2008–2011, Spring 2023–2025 |
 | Electronics-I | EEE231 | Fall 2022, 2025 |
 | Electronic Devices and Circuits | CPE231 | Spring 2025 |
+
+Dr. Ali Arshad also designed and conducted the Electric Machines and Control Systems laboratories.
 
 ## Workshops
 

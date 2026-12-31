@@ -3,7 +3,7 @@ layout: archive
 title: "Research"
 excerpt: "Funded projects, research areas and collaborations of Ali Arshad at COMSATS University Islamabad."
 permalink: /ResearchProjects/
-author_profile: true
+lead: "Control of batteries, coal gasification and other energy systems, in theory, simulation and hardware."
 ---
 ## Intelligent battery pack for electric scooters
 
