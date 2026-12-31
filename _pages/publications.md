@@ -1,38 +1,22 @@
 ---
 layout: archive
 title: "Publications"
+excerpt: "Journal articles, conference papers and editorial by Ali Arshad Uppal."
 permalink: /publications/
 author_profile: true
 ---
+Dr. Ali Arshad publishes as **Ali Arshad Uppal** (A. A. Uppal). Five earlier papers appeared under A. Arshad. The list is also on [Google Scholar]({{ site.author.googlescholar }}) and [ORCID]({{ site.author.orcid }}).
 
-[Journal Articles](#journal-articles)\
-[Conference Papers](#conference-papers)\
-[Editorials](#editorial)
+[Journal articles](#journal-articles) · [Conference papers](#conference-papers) · [Editorial](#editorial)
 
-{% if site.author.googlescholar %}
-  You can also find my articles on <u><a href="{{site.author.googlescholar}}">my Google Scholar profile</a>.</u>
-{% endif %}
+## Journal articles
 
-{% include base_path %}
+{% include pub-list.html type="journal" %}
 
-## Journal Articles
-{% for post in site.publications reversed %}
-  {% if post.pubtype == 'journal' %}
-      {% include archive-single.html %}
-  {% endif %}
-{% endfor %}
+## Conference papers
 
+{% include pub-list.html type="conference" %}
 
-## Conference Papers
-{% for post in site.publications reversed %}
-  {% if post.pubtype == 'conference' %}
-      {% include archive-single.html %}
-  {% endif %}
-{% endfor %}
+## Editorial
 
-## Editorials
-{% for post in site.publications reversed %}
-  {% if post.pubtype == 'editorial' %}
-      {% include archive-single.html %}
-  {% endif %}
-{% endfor %}
+{% include pub-list.html type="editorial" %}

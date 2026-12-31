@@ -1,25 +1,19 @@
-# main links links
+# main links
 main:
   - title: "Research"
     url: /ResearchProjects/
-    
+
   - title: "Publications"
     url: /publications/
 
-  #- title: "Talks"
-   #url: /talks/    
-
   - title: "Teaching"
-    url: /MyTeaching/ 
+    url: /MyTeaching/
 
   - title: "Supervision"
     url: /supervision/
-    
-  #- title: "Blog Posts"
-   #url: /year-archive/
-    
+
   - title: "CV"
     url: /cv/
-    
- #- title: "Guide"
-   # url: /markdown/
+
+  - title: "Research group"
+    url: https://cesrg-lab.github.io/

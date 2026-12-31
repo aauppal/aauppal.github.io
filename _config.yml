@@ -7,10 +7,10 @@
 
 # Site Settings
 locale                   : "en-US"
-title                    : "Ali Arshad Uppal, Ph.D., SMIEEE"
+title                    : "Ali Arshad, Ph.D., SMIEEE"
 title_separator          : "-"
-name                     : &name "Ali Arshad Uppal"
-description              : &description "personal description"
+name                     : &name "Ali Arshad"
+description              : &description "Ali Arshad, Tenured Associate Professor of Electrical Engineering at COMSATS University Islamabad. Nonlinear, predictive and learning-based control of batteries and energy systems."
 url                      : https://aauppal.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "aauppal/aauppal.github.io"
@@ -68,20 +68,25 @@ og_image                 :  # Open Graph/Twitter default site image
 social:
   type                   : # Person or Organization (defaults to Person)
   name                   : # If the user or organization name differs from the site's name
-  links: # An array of links to social media profiles
+  links:
+    - "https://scholar.google.com/citations?user=4wvbCf4AAAAJ"
+    - "https://orcid.org/0000-0001-8016-5152"
+    - "https://www.linkedin.com/in/aauppal"
+    - "https://www.researchgate.net/profile/Ali-Arshad-6"
+    - "https://cesrg-lab.github.io/"
 
 
 # Analytics
 analytics:
-  provider               :  "google-universal" # false (default), "google", "google-universal", "custom"
+  provider               :  false # "google", "google-universal", "custom"
   google:
     tracking_id          :
 
 # Site Author
 author:
-  name             : "Ali Arshad Uppal"
+  name             : "Ali Arshad"
   avatar           : "UPhoto.png"
-  bio              : "Tenured Associate Professor, Room No. 229, Department of Electrical Engineering, COMSATS University Islamabad, Phone: +92 51 9049255."
+  bio              : "Tenured Associate Professor, Department of Electrical Engineering, COMSATS University Islamabad. Room 229. Phone: +92 51 9049255."
   location         : "Islamabad, Pakistan"
   employer         :
   pubmed           : #""
@@ -122,6 +127,25 @@ include:
   - _pages
   - files
 exclude:
+  # sample content that came with the template
+  - _posts
+  - _pages/archive-layout-with-content.md
+  - _pages/category-archive.html
+  - _pages/collection-archive.html
+  - _pages/markdown.md
+  - _pages/non-menu-page.md
+  - _pages/page-archive.html
+  - _pages/portfolio.html
+  - _pages/tag-archive.html
+  - _pages/talkmap.html
+  - _pages/talks.html
+  - _pages/teaching.html
+  - _pages/terms.md
+  - _pages/year-archive.html
+  - files/paper1.pdf
+  - files/paper2.pdf
+  - files/paper3.pdf
+  - talkmap
   - "*.sublime-project"
   - "*.sublime-workspace"
   - .asset-cache
@@ -174,16 +198,7 @@ kramdown:
 
 # Collections
 collections:
-  teaching:
-    output: true
-    permalink: /:collection/:path/
   publications:
-    output: true
-    permalink: /:collection/:path/
-  portfolio:
-    output: true
-    permalink: /:collection/:path/
-  talks:
     output: true
     permalink: /:collection/:path/
 
@@ -222,10 +237,8 @@ defaults:
       path: ""
       type: publications
     values:
-      layout: single
+      layout: publication
       author_profile: true
-      share: true
-      comments: true
   # _portfolio
   - scope:
       path: ""

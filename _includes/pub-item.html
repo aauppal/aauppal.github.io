@@ -1,0 +1,11 @@
+{%- comment -%} One publication. All text comes from the front matter of the file in _publications. {%- endcomment -%}
+<li class="pub"{% if include.number %} value="{{ include.number }}"{% endif %}>
+  <a class="pub__title" href="{{ pub.url | relative_url }}">{{ pub.title }}</a>
+  <span class="pub__authors">{{ pub.authors | markdownify | remove: "<p>" | remove: "</p>" | strip }}</span>
+  <span class="pub__venue"><em>{{ pub.venue }}</em>, {{ pub.details }}.</span>
+  <span class="pub__links">
+    {%- if pub.doi %}<a href="https://doi.org/{{ pub.doi }}">DOI</a>{% endif -%}
+    {%- if pub.pdf %}<a href="{{ pub.pdf | relative_url }}">PDF</a>{% endif -%}
+    {%- if pub.published_as %}<a href="{{ pub.published_as | relative_url }}">Published as an IEEE Control Systems Letters article</a>{% endif -%}
+  </span>
+</li>
